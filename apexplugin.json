@@ -1,12 +1,11 @@
 {
   "name": "Command Palette",
-  "version": "1.0",
+  "version": "1.1",
   "description": "<p>A Ctrl+K search box that finds any page or command in your app and runs it from the keyboard.</p><p>Commands: rows of the region source (title, link, group, icon, description, keywords, shortcut, value, action), plus the app's Navigation Menu as the user sees it and, optionally, the page's apex.actions. JavaScript can add commands with their own function. Search: fuzzy matching on titles, paths, descriptions and keywords, with the matched letters highlighted; recently used commands come first. Running a command: opens its link, invokes its apex.actions action, sets Set Item and fires Command Palette - Command Selected for Dynamic Actions.</p><p>Live demo: sign in as demo with the password Demo.</p><p>Requires Oracle APEX 26.2 or later.</p>",
   "keywords": [
     "oracle",
     "apex",
     "plugin",
-    "techrevx",
     "command palette",
     "search",
     "ctrl+k",
@@ -21,9 +20,9 @@
   },
   "license": "MIT",
   "author": {
-    "name": "TechRevX",
+    "name": "Aamir Sohail",
     "email": "aamir_sohail@live.com",
-    "url": "https://www.techrevx.com"
+    "url": "https://github.com/aamirkhanz"
   },
   "repository": {
     "type": "git",

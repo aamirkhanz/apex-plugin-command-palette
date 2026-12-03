@@ -1,5 +1,5 @@
 /*
- * Command Palette region plug-in for Oracle APEX (TechRevX, www.techrevx.com)
+ * Command Palette region plug-in for Oracle APEX (Aamir Sohail)
  *
  * techrevx.commandPalette.init( regionId, options ) is called by the render procedure. The palette dialog is built
  * on first use and appended to <body>. Commands come from:

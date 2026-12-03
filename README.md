@@ -10,7 +10,7 @@ A Ctrl+K search box that finds any page or command in your app and runs it from 
 |---|---|
 | **Type** | Region plug-in |
 | **Internal name** | `COM.TECHREVX.COMMAND_PALETTE` |
-| **Version** | 1.0 |
+| **Version** | 1.1 |
 | **Requires** | Oracle APEX 26.2 or later |
 | **License** | MIT |
 
@@ -156,4 +156,4 @@ MIT, see [LICENSE](LICENSE).
 
 ## More plug-ins
 
-Documentation, updates and more plug-ins for Oracle APEX by [TechRevX](https://www.techrevx.com).
+Documentation, updates, more plug-ins and UI kits for Oracle APEX by [Aamir Sohail](https://github.com/aamirkhanz).

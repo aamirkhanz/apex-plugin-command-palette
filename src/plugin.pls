@@ -1,4 +1,4 @@
--- Command Palette region plug-in (TechRevX, www.techrevx.com)
+-- Command Palette region plug-in (Aamir Sohail)
 -- render: the search button (Display = Search Button) and techrevx.commandPalette.init (command-palette.js).
 --         Commands are not part of the page: the palette asks for them the first time it opens.
 -- ajax:   x01 = LIST returns the commands of the region source:
